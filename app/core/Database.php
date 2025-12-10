@@ -16,7 +16,7 @@ class Database {
 
         // Opsi untuk optimasi koneksi
         $option = [
-            PDO::ATTR_PERSISTENT => true, // Agar koneksi terjaga
+            PDO::ATTR_PERSISTENT => true,
             PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION
         ];
 

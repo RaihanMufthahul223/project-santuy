@@ -6,3 +6,6 @@ require_once 'core/App.php';
 require_once 'core/Controller.php';
 
 // Bisa tambahkan config database atau constant di sini
+require_once 'core/Database.php';
+require_once 'core/Flasher.php';
+require_once 'core/Sanitizer.php';

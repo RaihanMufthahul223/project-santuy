@@ -1,11 +1,4 @@
 document.addEventListener("DOMContentLoaded", (event) => {
-  const depositModal = document.getElementById("depositModal");
-  depositModal.addEventListener("show.bs.modal", (event) => {
-    const button = event.relatedTarget;
-    const amount = button.getAttribute("data-amount");
-    const modalAmountSpan = depositModal.querySelector("#modalAmount");
-    modalAmountSpan.textContent = amount;
-  });
 
   gsap.registerPlugin(ScrollTrigger);
 

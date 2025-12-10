@@ -32,6 +32,12 @@
       overflow: hidden;
       padding-top: 80px;
     }
+
+    .navbar .dropdown-toggle::after {
+      display: none !important;
+      content: none !important;
+      border: none !important;
+    }
   </style>
 </head>
 
